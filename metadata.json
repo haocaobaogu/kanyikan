@@ -1,0 +1,6 @@
+{
+  "name": "光影志 · 本地相册与地图足迹",
+  "description": "面向 Windows 本地的 Rust + Tauri 架构摄影相册管理与高德地图足迹可视化工作站。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
